@@ -39,6 +39,8 @@ from channels.auth import AuthMiddlewareStack
 from .middlewares import TokenAuthMiddleWare
 from channels.security.websocket import AllowedHostsOriginValidator
 
+import utils.transport
+import utils.session
 # application = ProtocolTypeRouter({
 #     'http': get_asgi_application(),
 #     'websocket': TokenAuthMiddleWare(
